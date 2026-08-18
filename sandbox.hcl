@@ -48,7 +48,7 @@ resource "vm" "box" {
     exec {
       script = <<-EOT
         set -e
-        getent hosts mytarget
+        getent hosts mytarget.sandbox.internal
         getent hosts myvm.sandbox.internal
       EOT
     }
