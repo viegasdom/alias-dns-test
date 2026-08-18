@@ -3,6 +3,9 @@ resource "lab" "alias_dns_test" {
   description = "Verifies container and VM network alias DNS resolution (UNA-587 and UNA-588)."
 
   settings {
+    timelimit {
+      duration = "1h"
+    }
     idle {
       enabled = false
     }
