@@ -1,6 +1,6 @@
 resource "lab" "alias_dns_test" {
   title       = "Alias DNS test"
-  description = "Verifies container and VM network alias DNS resolution (UNA-587 and UNA-588)."
+  description = "Verifies container and VM DNS naming: multi-network per-network resolution, scoped and alias names, short-name suppression, and reverse lookups."
 
   settings {
     timelimit {

@@ -4,6 +4,6 @@ resource "terminal" "client" {
 }
 
 resource "terminal" "vm" {
-  target = resource.vm.box
+  target = resource.vm.svc
   shell  = "/bin/bash"
 }
